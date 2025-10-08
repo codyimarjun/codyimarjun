@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hi, I'm Cody Imarjun!
 
-<!--
-**codyimarjun/codyimarjun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! Here you'll find a collection of my projects, collaborations, and contributions to the open-source community. I'm passionate about building innovative solutions, sharing knowledge, and connecting with like-minded developers.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 💡 **Who I am:**  
+  *(Brief introduction about your profession or interests goes here.)*
+
+- 🌱 **What I'm learning:**  
+  *(Share what you're currently exploring or learning in tech.)*
+
+- 👯 **How I collaborate:**  
+  *(Describe your preferred way of working with others or open-source projects.)*
+
+---
+
+## 🛠️ Skills & Tools
+
+*(List your top programming languages, frameworks, and tools—e.g., Python, JavaScript, React, Docker, etc.)*
+
+---
+
+## 🌟 Featured Projects
+
+| Project | Description | Tech Stack |
+| ------- | ----------- | ---------- |
+| [Project Name](#) | A short summary of what this project does. | #Python #Django |
+| [Project Name](#) | Another cool project highlight. | #TypeScript #React |
+
+---
+
+## 📊 GitHub Stats
+
+![Cody's GitHub stats](https://github-readme-stats.vercel.app/api?username=codyimarjun&show_icons=true&theme=radical)
+
+---
+
+## 📫 Connect With Me
+
+- [LinkedIn](#)
+- [Twitter/X](#)
+- [Personal Website](#)
+
+---
+
+_Thanks for visiting! Let's build something amazing together._
